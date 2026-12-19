@@ -94,18 +94,18 @@
     "mode": "enriched",
     "author": "OMNIA · base Dymerz · compléments Lazy Citizen",
     "license": "Base MIT · compléments Apache-2.0 · textes CIG · couverture partielle déclarée",
-    "source": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/2c3cddfc7c6e914296854929204dcdb06d12631f/packs/LIVE/13468618/a0668073150930f8/coverage.json",
-    "version": "OMNIA-LIVE-13468618-a06680731509-partiel",
-    "download": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/2c3cddfc7c6e914296854929204dcdb06d12631f/packs/LIVE/13468618/a0668073150930f8/global.ini",
-    "sha256": "a0668073150930f8d728a7bd36bda5a12a9729fe42ec19c940926ce33540e464",
+    "source": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/8e41d854ea95335a60e0b347a05d571289ef8bca/packs/LIVE/13468618/84cb61c84e8891d5/coverage.json",
+    "version": "OMNIA-LIVE-13468618-fr-complement-84cb61c84e88",
+    "download": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/8e41d854ea95335a60e0b347a05d571289ef8bca/packs/LIVE/13468618/84cb61c84e8891d5/global.ini",
+    "sha256": "84cb61c84e8891d55214ff336eba272416b042a31bdcd97a8feb98c03f629829",
     "english_slot": false,
     "experimental": false,
     "coverage": {
       "total": 94907,
-      "translated": 65780,
+      "translated": 67713,
       "official": 11095,
-      "english": 17994,
-      "draft": 38,
+      "english": 16099,
+      "draft": 0,
       "supplements": 749
     }
   }
