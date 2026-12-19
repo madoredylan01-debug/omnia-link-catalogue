@@ -367,5 +367,21 @@
         "supplements": 1840
       }
     }
+  },
+  {
+    "publishedAt": "2026-12-19T12:35:02.174Z",
+    "previousCommit": "2c3cddfc7c6e914296854929204dcdb06d12631f",
+    "decisions": [
+      {
+        "channel": "LIVE",
+        "build": "13468618",
+        "mode": "enriched",
+        "sha256": "a0668073150930f8d728a7bd36bda5a12a9729fe42ec19c940926ce33540e464",
+        "detectedAt": "2026-12-19T12:34:59.089Z",
+        "status": "validated",
+        "validatedAt": "2026-12-19T12:35:01.663Z",
+        "reviewedBy": "Contrôles OMNIA : source autorisée, build exact, variables, couverture et tests générateur. Essai en jeu non réalisé."
+      }
+    ]
   }
 ]

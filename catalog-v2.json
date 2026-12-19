@@ -87,5 +87,26 @@
       "draft": 50,
       "supplements": 19
     }
+  },
+  {
+    "channel": "LIVE",
+    "build": "13468618",
+    "mode": "enriched",
+    "author": "OMNIA · base Dymerz · compléments Lazy Citizen",
+    "license": "Base MIT · compléments Apache-2.0 · textes CIG · couverture partielle déclarée",
+    "source": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/2c3cddfc7c6e914296854929204dcdb06d12631f/packs/LIVE/13468618/a0668073150930f8/coverage.json",
+    "version": "OMNIA-LIVE-13468618-a06680731509-partiel",
+    "download": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/2c3cddfc7c6e914296854929204dcdb06d12631f/packs/LIVE/13468618/a0668073150930f8/global.ini",
+    "sha256": "a0668073150930f8d728a7bd36bda5a12a9729fe42ec19c940926ce33540e464",
+    "english_slot": false,
+    "experimental": false,
+    "coverage": {
+      "total": 94907,
+      "translated": 65780,
+      "official": 11095,
+      "english": 17994,
+      "draft": 38,
+      "supplements": 749
+    }
   }
 ]
