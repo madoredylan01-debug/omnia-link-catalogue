@@ -399,5 +399,21 @@
         "reviewedBy": "Contrôles OMNIA : source autorisée, build exact, variables, couverture et tests générateur. Essai en jeu non réalisé."
       }
     ]
+  },
+  {
+    "publishedAt": "2026-12-19T13:40:00.275Z",
+    "previousCommit": "0adad2947a4f329481c74dd280df2cd6fae490af",
+    "decisions": [
+      {
+        "channel": "LIVE",
+        "build": "13468618",
+        "mode": "enriched",
+        "sha256": "009853b535d9ce4db2012c87ff584d2759df3a2b39fd1231382ff0c4e824cc08",
+        "detectedAt": "2026-12-19T13:39:57.522Z",
+        "status": "validated",
+        "validatedAt": "2026-12-19T13:39:59.795Z",
+        "reviewedBy": "Contrôles OMNIA : source autorisée, build exact, variables, couverture et tests générateur. Essai en jeu non réalisé."
+      }
+    ]
   }
 ]

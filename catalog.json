@@ -70,10 +70,10 @@
     "mode": "enriched",
     "author": "OMNIA · base Dymerz · compléments Lazy Citizen",
     "license": "Base MIT · compléments Apache-2.0 · textes CIG · couverture partielle déclarée",
-    "source": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/8e41d854ea95335a60e0b347a05d571289ef8bca/packs/LIVE/13468618/84cb61c84e8891d5/coverage.json",
-    "version": "OMNIA-LIVE-13468618-fr-complement-84cb61c84e88",
-    "download": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/8e41d854ea95335a60e0b347a05d571289ef8bca/packs/LIVE/13468618/84cb61c84e8891d5/global.ini",
-    "sha256": "84cb61c84e8891d55214ff336eba272416b042a31bdcd97a8feb98c03f629829",
+    "source": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/0adad2947a4f329481c74dd280df2cd6fae490af/packs/LIVE/13468618/009853b535d9ce4d/coverage.json",
+    "version": "OMNIA-LIVE-13468618-fr-complement-009853b535d9",
+    "download": "https://raw.githubusercontent.com/madoredylan01-debug/omnia-link-catalogue/0adad2947a4f329481c74dd280df2cd6fae490af/packs/LIVE/13468618/009853b535d9ce4d/global.ini",
+    "sha256": "009853b535d9ce4db2012c87ff584d2759df3a2b39fd1231382ff0c4e824cc08",
     "english_slot": false,
     "experimental": false
   }
