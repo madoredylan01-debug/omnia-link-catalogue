@@ -415,5 +415,37 @@
         "reviewedBy": "Contrôles OMNIA : source autorisée, build exact, variables, couverture et tests générateur. Essai en jeu non réalisé."
       }
     ]
+  },
+  {
+    "publishedAt": "2027-01-01T01:53:33.671Z",
+    "previousCommit": "69f2f6e37b72468d26e208114155ca2e015a5a90",
+    "decisions": [
+      {
+        "channel": "LIVE",
+        "build": "13468618",
+        "mode": "enriched",
+        "sha256": "23d1ae29a56b426b233d810bb7a5154404aec7e45023eecd175a9106685f8f8b",
+        "detectedAt": "2027-01-01T01:53:18.885Z",
+        "status": "validated",
+        "validatedAt": "2027-01-01T01:53:21.078Z",
+        "reviewedBy": "Contrôles automatiques OMNIA — source autorisée, build, variables et couverture partielle. Essai en jeu non réalisé."
+      },
+      {
+        "channel": "PTU",
+        "build": null,
+        "version": "4.10.3-1.17-20261104",
+        "detectedAt": "2026-11-09T20:43:25.402Z",
+        "status": "admin-review",
+        "reason": "Aucune approbation du fichier exact"
+      },
+      {
+        "channel": "LIVE",
+        "build": null,
+        "version": "4.10.3-1.17-20261115",
+        "detectedAt": "2026-11-15T15:37:11.124Z",
+        "status": "admin-review",
+        "reason": "Aucune approbation du fichier exact"
+      }
+    ]
   }
 ]
