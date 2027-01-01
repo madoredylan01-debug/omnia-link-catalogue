@@ -1,7 +1,7 @@
 {
   "LIVE": {
-    "fingerprint": "1dc2f8c53a05c66cd222a1a25056c4f9624e3f4bd1b9220bbd2ddfb942614e8c",
-    "build": "13468618",
-    "packSha256": "23d1ae29a56b426b233d810bb7a5154404aec7e45023eecd175a9106685f8f8b"
+    "fingerprint": "facdb74a39be41a68e77afb03d2811127bb5c2973d38f08950cbee33642b6322",
+    "build": "13486822",
+    "packSha256": "d3e71cfdc6bc0887d84556aaef057add45dd5942bc583bf86b9667295d588e11"
   }
 }
